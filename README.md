@@ -38,7 +38,7 @@ cd oebrio
 Depois é só abrir `index.html` diretamente, ou servir a pasta com qualquer servidor estático — por exemplo:
 
 ```bash
-npx serve .
+npx server .
 ```
 
 ## Deploy
