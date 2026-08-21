@@ -28,4 +28,4 @@ Fontes carregadas do Google Fonts: *Cormorant Garamond* (títulos e corpo) e *Ca
 
 ## Autoria
 
-Poemas e conceito por Ébrio. Mais poesia em [versosebrios.substack.com](https://versosebrios.substack.com).
+Poemas e conceito por Rafael, O Ébrio. Mais poesia em [versosebrios.substack.com](https://versosebrios.substack.com).
