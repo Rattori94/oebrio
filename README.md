@@ -26,29 +26,6 @@ O projeto é um único arquivo `index.html`, sem framework, sem bundler e sem de
 
 Fontes carregadas do Google Fonts: *Cormorant Garamond* (títulos e corpo) e *Caveat* (o verso manuscrito no guardanapo).
 
-## Rodando localmente
-
-Não há instalação nem build. Basta abrir o arquivo no navegador:
-
-```bash
-git clone https://github.com/Rattori94/oebrio.git
-cd oebrio
-```
-
-Depois é só abrir `index.html` diretamente, ou servir a pasta com qualquer servidor estático — por exemplo:
-
-```bash
-npx server .
-```
-
-## Deploy
-
-O projeto está publicado na Vercel a partir deste repositório. Como é HTML estático, qualquer novo push na branch principal atualiza o site automaticamente — não há passo de build a configurar.
-
-## Adicionando novos versos
-
-Os poemas ficam todos no topo do `<script>`, dentro do objeto `VERSOS`. Para adicionar um verso a uma bebida existente, basta incluir um novo objeto `{ texto: "...", fonte: "..." }` na lista correspondente — o `texto` aceita quebras de linha com `\n`, que são respeitadas graças ao `white-space: pre-line` do guardanapo.
-
 ## Autoria
 
 Poemas e conceito por Ébrio. Mais poesia em [versosebrios.substack.com](https://versosebrios.substack.com).
